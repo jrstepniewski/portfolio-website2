@@ -1,0 +1,497 @@
+/* Chapter 8 */
+:root {
+    --primary: #2563eb;
+    --dark: #1f2937;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: linear-gradient(to right, #f8fafc, #e2e8f0);
+    color: #1e293b;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+:is(h1, h2, h3) {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+h1 {
+    color: #2563eb;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #1e40af;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #475569;
+    font-weight: 600;
+}
+
+p {
+    font-size: 1rem;
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:visited {
+    color: #1d4ed8;
+}
+
+a:hover {
+    color: #f59e0b;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid #f59e0b;
+}
+
+a:active {
+    color: #dc2626;
+}
+
+section {
+    padding: 60px 0;
+    margin-bottom: 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Chapter 13: Sticky Navigation */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--dark);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+}
+
+nav ul {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a,
+nav a:visited {
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    position: relative;
+text-decoration: none;
+}
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: rgb(255, 218, 50);
+    transition: width 0.3s ease;
+}
+
+nav a.active::after {
+    width: 100%;
+}
+
+nav a:hover {
+    color: #fbbf24;
+}
+
+blockquote {
+    font-style: italic;
+    line-height: 1.8;
+}
+
+code {
+    font-family: 'Courier New', monospace;
+}
+
+input,
+textarea,
+select,
+button {
+    font-family: inherit;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-narrow {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Chapter 9 */
+aside {
+    border-left: 4px solid #f59e0b;
+    padding-left: 20px;
+}
+
+.projects-grid figure {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+table {
+    border: 1px solid #cbd5e1;
+}
+
+img {
+    border-radius: 6px;
+}
+
+footer {
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Chapter 10 */
+.tagline {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Chapter 11 */
+.skills-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+.skills-list > li {
+    background: var(--primary);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px 18px;
+    text-align: left;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+.timeline {
+    list-style: none;
+    counter-reset: year;
+    padding-left: 30px;
+}
+
+.timeline li {
+    position: relative;
+    padding-left: 40px;
+    border-left: 3px solid var(--primary);
+    margin-bottom: 20px;
+}
+
+.timeline li::before {
+    counter-increment: year;
+    content: counter(year);
+    position: absolute;
+    left: -15px;
+    top: 0;
+    background: var(--primary);
+    color: white;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    text-align: center;
+    line-height: 28px;
+}
+
+/* Chapter 12 */
+.projects-grid figure {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+table {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+form {
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+header {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+header h1,
+header h2,
+header p {
+    color: white;
+}
+
+footer {
+    background: linear-gradient(to right, #f1f5f9, #cbd5e1);
+    padding: 25px 0;
+}
+
+button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"] {
+    background-color: var(--primary);
+    color: white;
+}
+
+.projects-grid figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.12);
+}
+
+button:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+/* Chapter 13 */
+.project-card {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--primary);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    z-index: 1;
+}
+
+/* Chapter 13: Challenge 13.3 - Fixed Back-to-Top Button */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: none;
+    z-index: 99;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+#backToTop:hover {
+    background-color: var(--dark);
+}
+
+#backToTop:focus {
+    outline: 2px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #040813;
+    color: #f1f5f9;
+}
+
+/* Header, navigation, sections, and footer */
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode section,
+body.dark-mode footer {
+    background: #1e293b;
+    color: #f1f5f9;
+    border-color: #334155;
+}
+
+/* Headings */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #f1f5f9;
+}
+
+/* Links */
+body.dark-mode a,
+body.dark-mode a:visited {
+    color: #38bdf8;
+}
+
+/* Project cards */
+body.dark-mode .project-card {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+body.dark-mode .projects-grid figure {
+    background: #334155;
+    border-color: #475569;
+}
+
+/* Tables */
+body.dark-mode table {
+    background: #1e293b;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+body.dark-mode th {
+    background: #2563eb;
+    color: white;
+}
+
+body.dark-mode td {
+    color: #f1f5f9;
+}
+
+body.dark-mode tbody tr:nth-child(odd) {
+    background: #1e293b;
+}
+
+body.dark-mode tbody tr:nth-child(even) {
+    background: #334155;
+}
+
+/* Forms */
+body.dark-mode form {
+    background: #1e293b;
+    color: #f1f5f9;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: #334155;
+    color: #f1f5f9;
+    border: 1px solid #475569;
+}
+
+/* Aside */
+body.dark-mode aside {
+    border-color: #38bdf8;
+}
+
+body.dark-mode header {
+    background: transparent;
+    border-radius: 0;
+    color: #f1f5f9;
+}
+
+/* Project filter animation */
+.project-card {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+section {
+    scroll-margin-top: 80px;
+}
+/* Print Styles */
+@media print {
+    nav,
+    button,
+    #backToTop {
+        display: none !important;
+    }
+
+    * {
+        color: black !important;
+        background-color: white !important;
+        box-shadow: none !important;
+    }
+    .print-summary {
+    display: block !important;
+}
+}
+/* Print Summary */
+.print-summary {
+    display: none;
+}
+
+/* 21.2, progress bar */
+    .progress-container {
+    width: 100%;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background-color: rgb(60, 172, 236);
+    border-radius: 5px;
+    transition: width 0.2s ease;
+}
+nav a.active {
+    color: rgb(255, 198, 42);
+    font-weight: bold;
+    text-shadow: 0 0 2px rgb(255, 198, 42);
+}

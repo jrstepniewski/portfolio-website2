@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../../ocvts-notes"
+		},
+		{
+			"path": "../prac7"
+		},
+		{
+			"path": "../../prac7 (1)/prac7"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "prac7"
+	}
+}
